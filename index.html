@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-circle">
+                    <img src="https://storage.googleapis.com/acciojob-open-file-collections/appsmith-uploads/4f93a7b449c944a9a6ee721ff7f1dc18.png" alt="Logo">
+                </div>
+                <h2>Restaurant Menu</h2>
+                <p class="slogan">Bon Appetit</p>
+            </div>
+            
+            <nav class="nav-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li>1. Home</li>
+                    <li>2. Your Orders</li>
+                    <li>3. Wallet</li>
+                    <li>4. Profile</li>
+                    <li>5. Logout</li>
+                </ul>
+            </nav>
+
+            <nav class="nav-section">
+                <h3>More About Us</h3>
+                <ul>
+                    <li>1. Our blog</li>
+                    <li>2. Upcoming Dishes</li>
+                    <li>3. Our Story</li>
+                    <li>4. Social Media Links</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header class="top-bar">
+                <div class="search-container">
+                    <i class="fa fa-search"></i>
+                    <input type="text" placeholder="Search Food Item">
+                </div>
+                <div class="auth-buttons">
+                    <button class="btn-signup">Signup</button>
+                    <button class="btn-login">Login</button>
+                    <div class="user-avatar">
+                        <img src="https://storage.googleapis.com/acciojob-open-file-collections/appsmith-uploads/4f93a7b449c944a9a6ee721ff7f1dc18.png" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <section id="hero-banner" class="banner">
+                <div class="banner-content">
+                    <div class="banner-text">
+                        <p class="special-tag">WEEKEND SPECIAL</p>
+                        <h1>Delicious <br> FOOD MENU</h1>
+                        <button class="order-now">ORDER NOW</button>
+                        <div class="contact-info">
+                            <p>323-517-4946</p>
+                            <p>WWW.YOURWEBSITE.COM</p>
+                        </div>
+                    </div>
+                    <div class="offer-badge">
+                        <span>UP TO</span>
+                        <span class="save-percent">SAVE 50% OFF</span>
+                    </div>
+                    <div class="delivery-badge">
+                        24/7 Home Delivery
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section">
+                <h3>Menu</h3>
+                <div id="food-list" class="food-grid"></div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
